@@ -1,0 +1,11 @@
+# Local Hugging Face publication package (includes model weights).
+/dooop-hf-package/
+
+# Python-generated files and local environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
